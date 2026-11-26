@@ -114,6 +114,16 @@ If you use our models, please cite the following papers:
 }
 ```
 
+```BibTex
+@inproceedings{savchenko2026emotiefflib,
+  title={{EmotiEffLib}: Towards Efficient Multimodal Emotion Analysis},
+  author={Savchenko, Andrey and Churaev, Egor},
+  booktitle={Proceedings of the 34th ACM International Conference on Multimedia},
+  pages={17152--17156},
+  year={2026}
+}
+```
+
 ## License
 
 The code of EmotiEffLib is released under the Apache-2.0 License. There is no limitation for both academic and commercial usage.
